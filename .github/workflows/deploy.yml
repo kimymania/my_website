@@ -19,5 +19,5 @@ jobs:
           REMOTE_HOST: ${{ secrets.SERVER_HOST }}
           REMOTE_USER: ${{ secrets.SERVER_USER }}
           SSH_PRIVATE_KEY: ${{ secrets.SERVER_SSH_KEY }}
-          TARGET: ~/apps/caddy/site/
+          TARGET: ~/caddy/site/
           EXCLUDE: "/.git/, /.github/, /.claude/"
