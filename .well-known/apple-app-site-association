@@ -5,8 +5,8 @@
         "appIDs": ["J8KRSJ9ZYH.com.daeon.score"],
         "components": [
           {
-            "/": "/projects/rootmi/join",
-            "comment": "RootMi group invites: opens the app to join the group in ?code="
+            "/": "/projects/rootmi/session",
+            "comment": "RootMi live sessions: opens the app to join the session in ?code="
           }
         ]
       }
